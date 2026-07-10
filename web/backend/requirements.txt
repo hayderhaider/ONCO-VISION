@@ -1,0 +1,11 @@
+fastapi>=0.95
+uvicorn[standard]>=0.22
+numpy>=1.24
+opencv-python-headless>=4.7
+torch
+ultralytics
+tensorflow
+scikit-image
+pydicom
+python-multipart
+pydantic
